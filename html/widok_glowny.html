@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Widok główny - Prototyp</title>
+    <meta name="description" content="Widok główny prototypu systemu zapisu na zawody Agility">
+    <link rel="stylesheet" href="../css/nav.css">
+</head>
+<body>
+<header class="header">
+    <a href="/" class="brand-logo-a-tag">
+        <span class="brand-logo-name">DogCup</span>
+    </a>
+
+    <nav class="navbar">
+        <ul class="navbar-lists" id="myTopnav">
+            <li>
+                <i class="fas fa-home"></i>
+                <a class="navbar-link home-link"
+                   href="widok_glowny.html">
+                    Widok główny
+                </a>
+            </li>
+            <li class="dropdown">
+                <button class="dropbtn">
+                    Dla uczestników
+                    <i class="fas fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="zapis_zawody.html" class="navbar-link">
+                        <i class="fas fa-sign"></i>
+                        Zapisz się
+                    </a>
+                    <a href="faq.html" class="navbar-link">
+                        <i class="fas fa-faq"></i>
+                        FAQ
+                    </a>
+                    <a href="regulamin.html" class="navbar-link">
+                        <i class="fas fa-regulamin"></i>
+                        Regulamin
+                    </a>
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <button class="dropbtn">
+                    Dla fanów
+                    <i class="fas fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="bilety.html" class="navbar-link">
+                        <i class="fas fa-buy"></i>
+                        Kup bilet
+                    </a>
+                    <a href="#" class="navbar-link">
+                        <i class="fas fa-price"></i>
+                        Cennik
+                    </a>
+                    <a href="#" class="navbar-link">
+                        <i class="fas fa-watch"></i>
+                        Transmisje
+                    </a>
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <button class="dropbtn">
+                    Archiwum
+                    <i class="fas fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="zapis_zawody.html" class="navbar-link">
+                        <i class="fas fa-rank"></i>
+                        Ranking
+                    </a>
+                    <a href="#" class="navbar-link">
+                        <i class="fas fa-photo"></i>
+                        Galeria
+                    </a>
+                </div>
+            </li>
+            <li>
+                <label class="switch">
+                    <input type="checkbox"
+                           id="darkModeToggle">
+                    <span class="slider round"></span>
+                </label>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+    <section id="main-section">
+        <h1 class="main-heading">
+            DogCup 2027
+        </h1>
+        <div class="main-container">
+            <a href="zapis_zawody.html" class="navbar-link">Zapisz się</a>
+            <a href="bilety.html" class="navbar-link">Kup bilety</a>
+            <a href="#" class="navbar-link">Oglądaj</a>
+            <a href="regulamin.html" class="navbar-link">Regulamin</a>
+            <a href="bilety.html" class="navbar-link">Kup bilety</a>
+            <p>opis</p>
+        </div>
+    </section>
+</main>
+
+<script src="../js/nav.js"></script>
+
+</body>
+</html>
