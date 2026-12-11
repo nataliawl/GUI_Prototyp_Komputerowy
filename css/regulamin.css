@@ -16,9 +16,10 @@
 }
  
 .regulamin-title {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
     text-align: center;
+    color: var(--heading-a-tag-color);
 }
  
 .regulamin-block h2 {
