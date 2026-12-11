@@ -303,3 +303,44 @@ footer {
     display: block;
 }
 
+/* Regulamin */
+.regulamin-section {
+    padding: 3rem 1.5rem;
+}
+ 
+.regulamin-block {
+    background-color: var(--header-green-color);
+    color: var(--heading-a-tag-color);
+    max-width: 1100px;
+    min-height: 75vh;
+    margin: 0 auto;
+    padding: 2.5rem 3rem;
+    border-radius: 10px;
+}
+ 
+.regulamin-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+ 
+.regulamin-block h2 {
+    color: var(--heading-a-tag-hover-color);
+    font-size: 1.25rem;
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+ 
+.regulamin-block p {
+    font-size: 1.05rem;
+}
+ 
+@media screen and (max-width: 768px) {
+    .regulamin-section {
+        padding: 1.5rem 1rem;
+    }
+ 
+    .regulamin-block {
+        padding: 1.5rem;
+    }
+}
