@@ -96,114 +96,132 @@
 </header>
 
 <main>
-    <form id="multiStepForm">
-        <div class="step active">
-            <h2>1: Dane osobiste</h2>
-            <label for="firstName">
-                Imię:
-            </label>
-            <input type="text" id="firstName"
-                   name="firstName">
-            <label for="lastName">
-                Nazwisko:
-            </label>
-            <input type="text" id="lastName"
-                   name="lastName">
-            <label for="email">
-                E-mail:
-            </label>
-            <input type="email" id="email"
-                   name="email">
-        </div>
-        <div class="step">
-            <h2>2: Dane psa</h2>
-            <label for="dog_cat">
-                <strong>Kategoria psa:</strong>
-            </label>
-            <div id="dog_cat" class="radio_dog_size">
-                <label class="radio_option">
-                    <input type="radio" id="dog_small" name="dog_size" value="maly">
-                    mały
+    <h1>Formularz zapisów na zawody</h1>
+
+    <div class="form_step_wrapper">
+        <form id="multiStepForm">
+            <div class="step active">
+                <h2>1: Dane osobiste</h2>
+                <label for="firstName">
+                    Imię:
                 </label>
-                <label class="radio_option">
-                    <input type="radio" id="dog_mid" name="dog_size" value="sredni">
-                    średni
+                <input type="text" id="firstName"
+                       name="firstName">
+                <label for="lastName">
+                    Nazwisko:
                 </label>
-                <label class="radio_option">
-                    <input type="radio" id="dog_big" name="dog_size" value="duzy">
-                    duży
+                <input type="text" id="lastName"
+                       name="lastName">
+                <label for="email">
+                    E-mail:
                 </label>
+                <input type="email" id="email"
+                       name="email">
+            </div>
+            <div class="step">
+                <h2>2: Dane psa</h2>
+                <label for="dog_cat">
+                    <strong>Kategoria psa:</strong>
+                </label>
+                <div id="dog_cat" class="radio_dog_size">
+                    <label class="radio_option">
+                        <input type="radio" id="dog_small" name="dog_size" value="maly">
+                        mały
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="dog_mid" name="dog_size" value="sredni">
+                        średni
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="dog_big" name="dog_size" value="duzy">
+                        duży
+                    </label>
+                </div>
+
+                <label for="dog_name">
+                    Imię psa:
+                </label>
+                <input type="text" id="dog_name"
+                       name="dog_name">
+                <label for="dog_name">
+                    Rasa psa:
+                </label>
+                <input type="text" id="dog_breed"
+                       name="dog_breed">
             </div>
 
-            <label for="dog_name">
-                Imię psa:
-            </label>
-            <input type="text" id="dog_name"
-                   name="dog_name">
-            <label for="dog_name">
-                Rasa psa:
-            </label>
-            <input type="text" id="dog_breed"
-                   name="dog_breed">
-        </div>
-
-        <div class="step">
-            <h2>3: Sposób płatności</h2>
-            <div class="radio_payment">
-                <label class="radio_option">
-                    <input type="radio" id="card" name="payment" value="card">
-                    Karta
-                </label>
-                <label class="radio_option">
-                    <input type="radio" id="blik" name="payment" value="blik">
-                    Blik
-                </label>
-                <label class="radio_option">
-                    <input type="radio" id="payU" name="payment" value="payU">
-                    PayU
-                </label>
+            <div class="step">
+                <h2>3: Sposób płatności</h2>
+                <div class="radio_payment">
+                    <label class="radio_option">
+                        <input type="radio" id="card" name="payment" value="card">
+                        Karta płatnicza
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="blik" name="payment" value="blik">
+                        Blik
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="payU" name="payment" value="payU">
+                        PayU
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="google" name="payment" value="card">
+                        Google Pay
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="apple" name="payment" value="card">
+                        Apple Pay
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="paypo" name="payment" value="card">
+                        PayPo
+                    </label>
+                </div>
             </div>
-        </div>
 
-        <div class="step">
-            <h2>4: Podsumowanie</h2><br>
-            <p><strong>Imię:</strong> Michalina</p>
-            <p><strong>Nazwisko:</strong> Zielińska</p>
-            <p><strong>E-mail:</strong> michalina.zelinska@example.mail.comn</p><br>
+            <div class="step">
+                <h2>4: Podsumowanie</h2><br>
+                <div class="sum_payment">
+                    <p><strong>Imię:</strong> Michalina</p>
+                    <p><strong>Nazwisko:</strong> Zielińska</p>
+                    <p><strong>E-mail:</strong> michalina.zelinska@example.mail.comn</p><br>
 
-            <p><strong>Imię psa:</strong> Tornado</p>
-            <p><strong>Kategoria psa:</strong> średni</p>
-            <p><strong>Rasa:</strong> cocker-spaniel</p><br>
+                    <p><strong>Imię psa:</strong> Tornado</p>
+                    <p><strong>Kategoria psa:</strong> średni</p>
+                    <p><strong>Rasa:</strong> cocker-spaniel</p><br>
 
-            <p><strong>Sposób płatności:</strong> PayU</p>
+                    <p><strong>Sposób płatności:</strong> PayU</p>
+                </div>
 
-        </div>
+            </div>
 
-        <div class="button-container">
-            <button type="button"
-                    class="prev">
-                Wstecz
-            </button>
-            <button type="button"
-                    class="next">
-                Dalej
-            </button>
-            <button type="submit">
-                <a href="potwierdzenie.html" class="navbar-link">
-                    Przejdź do płatności
-                </a>
-            </button>
-        </div>
-    </form>
-    <aside class="steps-sidebar">
-        <h2>Sekcje</h2>
-        <ol class="steps-list">
-            <li class="step-name active">1: Dane osobiste</li>
-            <li class="step-name">2: Dane psa</li>
-            <li class="step-name">3: Sposób płatności</li>
-            <li class="step-name">4: Podsumowanie</li>
-        </ol>
-    </aside>
+            <div class="button-container">
+                <button type="button"
+                        class="prev">
+                    Wstecz
+                </button>
+                <button type="button"
+                        class="next">
+                    Dalej
+                </button>
+                <button type="submit">
+                    <a href="potwierdzenie.html" class="navbar-link">
+                        Przejdź do płatności
+                    </a>
+                </button>
+            </div>
+        </form>
+        <aside class="steps-sidebar">
+            <h2>Sekcje</h2>
+            <ol class="steps-list">
+                <li class="step-name active">1: Dane osobiste</li>
+                <li class="step-name">2: Dane psa</li>
+                <li class="step-name">3: Sposób płatności</li>
+                <li class="step-name">4: Podsumowanie</li>
+            </ol>
+        </aside>
+    </div>
 </main>
 <script src="../js/steps.js"></script>
 <script src="../js/nav.js"></script>
