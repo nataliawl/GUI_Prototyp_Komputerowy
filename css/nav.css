@@ -19,7 +19,7 @@
     --header-green-color: #3C2B19;
     --primary-color: #785633;
     --heading-a-tag-color: #f2f3f9;
-    --heading-a-tag-hover-color: #36ed22;
+    --heading-a-tag-hover-color:  #dfbc98;
     --all-h2-color: #fff;
     --body-bg-color: #181D15;
 }
@@ -29,7 +29,13 @@ body {
     background-color: var(--body-bg-color);
     line-height: 1.6;
     overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
 
+main {
+    flex: 1;
 }
 
 .brand-logo-name {
@@ -229,28 +235,11 @@ h2 {
     margin-bottom: 0;
 }
 
-footer {
-    background-color: #333;
-    color: #fff;
-    text-align: center;
-    padding: 20px 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-}
-
-.dark-mode footer {
-    background-color: #222;
-    border-top: 2px solid #fff;
-}
-
-/* Dropdown */
 .dropdown {
     position: relative;
     display: inline-block;
 }
 
-/* Dropdown Button */
 .dropbtn {
     background-color: var(--primary-color);
     color: var(--heading-a-tag-color);
@@ -295,7 +284,6 @@ footer {
 }
 
 .dropdown-content a:hover {
-    color: var(--heading-color);
     background-color: var(--heading-a-tag-hover-color);
 }
 
