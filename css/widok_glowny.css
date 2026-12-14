@@ -240,8 +240,3 @@ footer {
     font-size: 0.85rem;
     opacity: 0.8;
 }
-
-.dark-mode footer {
-    background-color: #222;
-    border-top: 2px solid #fff;
-}
