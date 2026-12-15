@@ -33,7 +33,10 @@ form {
 }
 
 .step.active {
-    display: block;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
 }
 
 h1 {
@@ -57,6 +60,7 @@ p{
     margin-top: 30px;
 }
 
+.ticket-name,
 label {
     display: block;
     margin: 15px 0 5px;
@@ -64,6 +68,7 @@ label {
 
 }
 
+.wybierz-bilet,
 label strong{
     font-size: 22px;
 }
@@ -175,4 +180,99 @@ button[type="submit"]{
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+}
+
+.ticket-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ticket-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.counter button {
+  background: var(--heading-a-tag-color);
+  border: none;
+  padding: 6px 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.counter button:hover {
+  background: var(--heading-a-tag-hover-color);
+}
+
+.counter span {
+    padding: 0px 12px;
+}
+
+.counter input {
+  width: 35px;
+  text-align: center;
+  border: none;
+  font-size: 20px;
+  pointer-events: none;
+}
+
+.miejsca-sekcje {
+    flex: 1;
+    display: grid;
+    /* 5 kolumn: boczne węższe (1fr), środkowa szersza (np. 2fr) - możesz dostosować proporcje */
+    grid-template-columns: 1fr 1fr 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    /* Odstępy między elementami (opcjonalnie) */
+    gap: 8px;
+    grid-template-areas:
+        "E A D     C F"
+        "E A Scena C F"
+        "E A B     C F";
+}
+
+.miejsca-sekcja-a { grid-area: A; }
+.miejsca-sekcja-b { grid-area: B; }
+.miejsca-sekcja-c { grid-area: C; }
+.miejsca-sekcja-d { grid-area: D; }
+.miejsca-sekcja-e { grid-area: E; }
+.miejsca-sekcja-f { grid-area: F; }
+.miejsca-sekcja-scena { grid-area: Scena; }
+
+.miejsca-sekcje > * {
+    border-radius: 5px;
+    border: 1px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.miejsca-sekcje input[type="radio"] {
+    display: none;
+}
+
+.miejsca-sekcje label:hover {
+    background-color: #ccc;
+}
+
+.miejsca-sekcje label:has(input:checked) {
+    background-color: var(--heading-a-tag-hover-color);
+    color: var(--heading-a-tag-color);
+}
+
+.miejsca-sekcja-scena {
+    background-color: var(--header-green-color);
+    color: var(--heading-a-tag-color);
 }

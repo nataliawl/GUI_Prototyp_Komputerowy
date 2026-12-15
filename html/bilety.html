@@ -6,7 +6,7 @@
     <title>Widok główny - Prototyp</title>
     <meta name="description" content="Zakup biletów na zawody Agility">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="../css/widok_glowny.css">
+    <link rel="stylesheet" href="../css/steps.css">
 </head>
 <body>
 
@@ -85,7 +85,170 @@
 </header>
 
 <main>
+    <h1>Kup bilet</h1>
+    <div class="form_step_wrapper">
+        <form id="multiStepForm">
+            <div class="step active">
+                <h2>1: Wybierz miejsce</h2>
+                <div class="miejsca-sekcje">
+                    <label class="miejsca-sekcja-a">
+                        <input type="radio" name="sekcja" value="A">
+                        <span>A</span>
+                    </label>
+                    <label class="miejsca-sekcja-b">
+                        <input type="radio" name="sekcja" value="B">
+                        <span>B</span>
+                    </label>
+                    <label class="miejsca-sekcja-c">
+                        <input type="radio" name="sekcja" value="C">
+                        <span>C</span>
+                    </label>
+                    <label class="miejsca-sekcja-d">
+                        <input type="radio" name="sekcja" value="D">
+                        <span>D</span>
+                    </label>
+                    <label class="miejsca-sekcja-e">
+                        <input type="radio" name="sekcja" value="E">
+                        <span>E</span>
+                    </label>
+                    <label class="miejsca-sekcja-f">
+                        <input type="radio" name="sekcja" value="F">
+                        <span>F</span>
+                    </label>
+                    <div class="miejsca-sekcja-scena">Scena</div>
+                </div>
+            </div>
+            <div class="step">
+                <h2>2: Rodzaj biletu</h2>
+                <div>
+                    <strong class="wybierz-bilet">Wybierz bilet</strong>
+                    <ul class="ticket-list">
+                        <li class="ticket-item">
+                            <span class="ticket-name">Normalny / 100zł</span>
+                            <div class="counter">
+                                <button type="button" onclick="let s=this.nextElementSibling; s.textContent=Math.max(0, +s.textContent-1)">-</button>
+                                <span>0</span>
+                                <button type="button" onclick="let s=this.previousElementSibling; s.textContent=+s.textContent+1">+</button>
+                            </div>
+                        </li>
+                        <li class="ticket-item">
+                            <span class="ticket-name">Ulgowy (0-11 lat) / 50zł</span>
+                            <div class="counter">
+                                <button type="button" onclick="let s=this.nextElementSibling; s.textContent=Math.max(0, +s.textContent-1)">-</button>
+                                <span>0</span>
+                                <button type="button" onclick="let s=this.previousElementSibling; s.textContent=+s.textContent+1">+</button>
+                            </div>
+                        </li>
+                        <li class="ticket-item">
+                            <span class="ticket-name">Ulgowy (12-26 lat) / 75zł</span>
+                            <div class="counter">
+                                <button type="button" onclick="let s=this.nextElementSibling; s.textContent=Math.max(0, +s.textContent-1)">-</button>
+                                <span>0</span>
+                                <button type="button" onclick="let s=this.previousElementSibling; s.textContent=+s.textContent+1">+</button>
+                            </div>
+                        </li>
+                        <li class="ticket-item">
+                            <span class="ticket-name">Seniorzy (65+ lat) / 65zł</span>
+                            <div class="counter">
+                                <button type="button" onclick="let s=this.nextElementSibling; s.textContent=Math.max(0, +s.textContent-1)">-</button>
+                                <span>0</span>
+                                <button type="button" onclick="let s=this.previousElementSibling; s.textContent=+s.textContent+1">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step">
+                <h2>3: Dane osobiste</h2>
+                <label for="firstName">
+                    Imię:
+                </label>
+                <input type="text" id="firstName"
+                       name="firstName">
+                <label for="lastName">
+                    Nazwisko:
+                </label>
+                <input type="text" id="lastName"
+                       name="lastName">
+                <label for="email">
+                    E-mail:
+                </label>
+                <input type="email" id="email"
+                       name="email">
+            </div>
 
+            <div class="step">
+                <h2>4: Sposób płatności</h2>
+                <div class="radio_payment">
+                    <label class="radio_option">
+                        <input type="radio" id="card" name="payment" value="card">
+                        Karta płatnicza
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="blik" name="payment" value="blik">
+                        Blik
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="payU" name="payment" value="payU">
+                        PayU
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="google" name="payment" value="card">
+                        Google Pay
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="apple" name="payment" value="card">
+                        Apple Pay
+                    </label>
+                    <label class="radio_option">
+                        <input type="radio" id="paypo" name="payment" value="card">
+                        PayPo
+                    </label>
+                </div>
+            </div>
+
+            <div class="step">
+                <h2>5: Podsumowanie</h2><br>
+                <div class="sum_payment">
+                    <p><strong>Imię:</strong> Anna</p>
+                    <p><strong>Nazwisko:</strong> Winnicka</p>
+                    <p><strong>E-mail:</strong> anna.winnicka@example.mail.comn</p><br>
+
+                    <p><strong>Bilet:</strong> Normalny 2x, Ulgowy 1x (12-26 lat)</p>
+                    <p><strong>Sekcja:</strong> A, Miejsce 12, 13, 14</p>
+
+                    <p><strong>Sposób płatności:</strong> Blik</p>
+                </div>
+
+            </div>
+
+            <div class="button-container">
+                <button type="button"
+                        class="prev">
+                    Wstecz
+                </button>
+                <button type="button"
+                        class="next">
+                    Dalej
+                </button>
+                <button type="submit">
+                    <a href="potwierdzenie.html" class="navbar-link">
+                        Przejdź do płatności
+                    </a>
+                </button>
+            </div>
+        </form>
+        <aside class="steps-sidebar">
+            <h2>Sekcje</h2>
+            <ol class="steps-list">
+                <li class="step-name active">1: Wybierz miejsce</li>
+                <li class="step-name">2: Rodzaj biletu</li>
+                <li class="step-name">3: Dane osobiste</li>
+                <li class="step-name">4: Sposób płatności</li>
+                <li class="step-name">5: Podsumowanie</li>
+            </ol>
+        </aside>
+    </div>
 </main>
 
 <footer class="site-footer">
@@ -94,6 +257,7 @@
     </div>
 </footer>
 
+<script src="../js/steps.js"></script>
 <script src="../js/nav.js"></script>
 
 </body>
