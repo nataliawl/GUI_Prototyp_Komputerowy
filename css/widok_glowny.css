@@ -11,27 +11,6 @@ body {
     width: 100%;
 }
 
-.navbar-lists {
-    align-items: center;
-}
-
-.navbar-lists > li {
-    display: flex;
-    align-items: center;
-}
-
-.brand-logo-a-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.brand-logo-a-tag i {
-    font-size: 1.5rem;
-    color: var(--heading-a-tag-hover-color);
-}
-
-
 .home-wrapper {
     max-width: 1100px;
     margin: 0 auto;
@@ -45,7 +24,7 @@ body {
 
 .hero-header h1 {
     font-size: 2.8rem;
-    color: var(--heading-a-tag-color);
+    color: var(--nav-color);
     letter-spacing: 0.5px;
     margin-bottom: 0.35rem;
 }
@@ -53,7 +32,7 @@ body {
 .hero-subtitle {
     font-size: 1.35rem;
     font-weight: bold;
-    color: var(--heading-a-tag-hover-color);
+    color: var(--nav-hover);
 }
 
 .hero-buttons {
@@ -77,8 +56,8 @@ body {
     text-align: center;
     padding: 0.85rem 2rem;
     border-radius: 999px;
-    background-color: var(--header-green-color);
-    color: var(--heading-a-tag-color);
+    background-color: var(--header-color);
+    color: var(--nav-color);
     font-size: 1.05rem;
     font-weight: bold;
     border: 2px solid transparent;
@@ -87,21 +66,21 @@ body {
 }
 
 .pill-btn:hover {
-    background-color: var(--primary-color-hover);
-    color: var(--heading-a-tag-hover-color);
-    border-color: var(--heading-a-tag-hover-color);
+    background-color: var(--button-hover);
+    color: var(--nav-hover);
+    border-color: var(--nav-hover);
     transform: translateY(-2px);
 }
 
 .pill-btn.primary {
-    background-color: var(--heading-a-tag-hover-color);
-    color: var(--all-h2-color);
+    background-color: var(--nav-hover);
+    color: var(--dark-brown);
 }
 
 .pill-btn.primary:hover {
-    background-color: var(--heading-a-tag-color);
-    color: var(--all-h2-color);
-    border-color: var(--header-green-color);
+    background-color: var(--nav-color);
+    color: var(--dark-brown);
+    border-color: var(--header-color);
 }
 
 .dark-mode .pill-btn.primary,
@@ -118,8 +97,8 @@ body {
 
 .description-card,
 .illustration-card {
-    background-color: var(--header-green-color);
-    color: var(--heading-a-tag-color);
+    background-color: var(--header-color);
+    color: var(--nav-color);
     border-radius: 10px;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
 }
@@ -132,7 +111,7 @@ body {
 }
 
 .description-card h2 {
-    color: var(--heading-a-tag-hover-color);
+    color: var(--nav-hover);
     font-size: 1.4rem;
     margin-bottom: 1rem;
 }
@@ -198,50 +177,3 @@ body {
     }
 }
 
-.dark-mode .dropdown-content {
-    background-color: #261b10;
-    border: 1px solid #785633;
-    min-width: 175px;
-}
-
-.dark-mode .dropdown-content a {
-    color: #f2f3f9;
-}
-
-.dark-mode .dropdown-content a:hover {
-    background-color: #604428;
-    color: #dfbc98;
-}
-
-.navbar .switch .slider {
-    background-color: #dfbc98;
-}
-
-.navbar .switch .slider:before {
-    background-color: #3C2B19;
-}
-
-.dark-mode .navbar .switch .slider,
-.dark-mode .navbar .switch input:checked + .slider {
-    background-color: #6e7c63;
-}
-
-.dark-mode .navbar .switch .slider:before,
-.dark-mode .navbar .switch input:checked + .slider:before {
-    background-color: #fcf9f6;
-}
-
-footer {
-    background-color: var(--header-green-color);
-    color: var(--heading-a-tag-color);
-    border-top: 1px solid rgba(223, 188, 152, 0.25);
-    width: 100%;
-}
-
-.footer-bottom {
-    border-top: 1px solid rgba(223, 188, 152, 0.18);
-    text-align: center;
-    padding: 1rem 1.5rem;
-    font-size: 0.85rem;
-    opacity: 0.8;
-}

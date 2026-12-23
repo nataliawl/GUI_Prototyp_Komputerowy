@@ -10,8 +10,9 @@ main {
 .payment {
     width: 650px;
     height: 450px;
-    background-color: var(--heading-a-tag-color);
-    color: #212121;
+    background-color: var(--header-color);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+    color: var(--nav-hover);
     padding: 50px 60px 40px;
     border-radius: 8px;
     display: flex;
@@ -21,20 +22,28 @@ main {
 }
 .second_line {
     font-size: 24px;
-    color: var(--all-h2-color);
+    color: var(--nav-hover);
 }
 
 .first_line {
     font-size: 35px;
     font-weight: bold;
-
 }
 
 .return {
-    background-color: var(--primary-color);
-    color: var(--heading-a-tag-color);
+    background-color: var(--button-color);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+    color: var(--nav-color);
     padding: 15px 35px;
     border-radius: 5px;
+    border: 2px solid transparent;
     font-size: 25px;
     font-weight: bold;
+    transition: transform 0.2s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.return:hover{
+    color: var(--nav-hover);
+    border-color: var(--nav-hover);
+    background-color: var(--button-hover);
 }
